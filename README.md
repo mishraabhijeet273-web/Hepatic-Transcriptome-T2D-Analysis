@@ -13,9 +13,9 @@ GEO2R (limma) → exploratory heatmap → moderated t-statistic ranking → WebG
 - 12,502 ranked symbols, 11,966 mapped Entrez IDs.
 - Ten of the 20 reported pathways met FDR ≤ 0.05; all positive NES. Carbon metabolism NES 2.315, FDR 0.002439.
 
-![Pathways](figures/pathway_summary.png)
+![Pathways](pathway_summary.png)
 
-![Exploratory heatmap](figures/GSE15653_exploratory_heatmap.png)
+![Exploratory heatmap](GSE15653_exploratory_heatmap.png)
 
 ## Files
 - `data/`: series matrix, full GEO2R table, ranked list, heatmap values.
