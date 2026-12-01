@@ -11,7 +11,7 @@ GEO2R (limma) → exploratory heatmap → moderated t-statistic ranking → WebG
 ## Results
 - 22,283 probes; zero at adjusted P < 0.05; minimum adjusted P = 0.0744.
 - 12,502 ranked symbols, 11,966 mapped Entrez IDs.
-- Ten of the 20 reported pathways met FDR ≤ 0.05; all positive NES. Carbon metabolism NES 2.315, FDR 0.002439.
+- 10 of the 20 reported pathways met FDR ≤ 0.05; all positive NES. Carbon metabolism NES 2.315, FDR 0.002439.
 
 ![Pathways](pathway_summary.png)
 
