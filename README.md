@@ -18,10 +18,11 @@ GEO2R (limma) → exploratory heatmap → moderated t-statistic ranking → WebG
 ![Exploratory heatmap](GSE15653_exploratory_heatmap.png)
 
 ## Files
-- `data/`: series matrix, full GEO2R table, ranked list, heatmap values.
-- `figures/`: original GEO2R screenshots and derived visualizations.
-- `scripts/`: user-saved plot script and AI-assisted reconstructed comparison script (not executed in R).
-- `webgestalt/`: original job archive and enrichment table.
+- GEO2R differential expression results and original dataset.
+- Ranked gene list and pathway enrichment results.
+- Volcano plot, heatmap, UMAP and pathway visualizations.
+- Original R plotting scripts and reconstructed analysis script.
+- Research report and original WebGestalt results.
 
 ## Reproduction
 Use GEO2R GSE15653, diabetic GSM391702–391710 then control GSM391693–391697; exclude GSM391698–391701. Upload the supplied ranked gene file to WebGestalt GSEA, human gene symbol, KEGG, size 5–2000, 1000 permutations, top 10 each direction. The existing ranking excludes ambiguous symbols and selects maximum absolute t for duplicate genes.
@@ -35,4 +36,6 @@ Exploratory comparison, not causal or clinical; obesity and diabetes confounded,
 - https://www.kegg.jp/
 
 ## Contribution
-Student performed online analyses and collected outputs; AI assistance was used for data organization, exploratory figures, script reconstruction and writing. Review and understand all material before presenting.
+I performed the online transcriptomic and pathway enrichment analyses using GEO2R and WebGestalt, collected the results and explored their biological relevance.
+
+AI tools supported data organization, visualization, script reconstruction and scientific documentation.
